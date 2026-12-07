@@ -1,0 +1,19 @@
+Package: flip7sim
+Title: Monte Carlo Simulation for Flip 7 Rounds
+Version: 0.0.0.9000
+Authors@R: person(
+    given = "Ryan Tueller",
+    family = "Krumperman",
+    email = "krump@byu.edu",
+    role = c("aut", "cre")
+  )
+Description: Simulates the remainder of a Flip 7 round from players' current
+    hands and specified strategies. Estimates expected round scores and
+    probabilities of busting and completing Flip 7 using Monte Carlo
+    simulation, with Monte Carlo standard errors.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Suggests:
+    roxygen2,
+    tinytest
+Config/roxygen2/version: 8.1.2
